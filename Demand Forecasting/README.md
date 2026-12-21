@@ -1,6 +1,6 @@
 # Demand Forecasting
 
-Aplikasi web untuk memprediksi permintaan produk (demand forecasting) berdasarkan harga, diskon, tingkat inventori, promosi, harga kompetitor, dan kategori produk. Aplikasi ini dibangun menggunakan Python, Streamlit, XGBoost, scikit-learn, dan pandas.
+Aplikasi web (streamlit) untuk memprediksi permintaan produk (demand forecasting) berdasarkan harga, diskon, tingkat inventori, promosi, harga kompetitor, dan kategori produk. Aplikasi ini dibangun menggunakan Python, Streamlit, XGBoost, scikit-learn, dan pandas.
 
 ## Prasyarat
 - Python 3.10 atau lebih baru
